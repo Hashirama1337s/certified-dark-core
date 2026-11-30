@@ -10,32 +10,29 @@ Moki & Julio · 2026 · version 2.0
 
 ## In plain words
 
-If dark matter is an ultralight particle, it can settle into a ball that its own gravity holds together, with a weak
-push between the particles. Such balls are discussed as the dense cores at the centres of dark-matter halos. The
-lowest-energy ball is well understood. The next one up has a single hollow shell inside it: the field changes sign
-once on the way out. Shelled balls like this are usually unstable.
+**The big question.** If dark matter (the unseen mass that holds galaxies together) is an ultralight particle, it can
+settle into a ball held together by its own gravity, with a weak push between the particles, a candidate for the dense cores of dark-matter halos. The next
+ball up from the simplest has a hollow shell inside (its field changes sign once on the way out), and shelled balls are
+usually unstable. Can one survive every small shake?
 
-In 2024 Chávez Nambo, Diez-Tejedor, Roque and Sarbach found, with careful numerics, a narrow window of central
-densities in which the one-shell ball survives every small shake
-([arXiv:2402.07998](https://arxiv.org/abs/2402.07998)). We found no earlier proof of this at any point of the window
-(search of arXiv to 16 November, INSPIRE and Zenodo to 17-18 November 2026).
+**The picture.** A hotel with a "no vacancy" sign. A shake can only grow if it finds a free room: a "downhill"
+direction of the ball's energy. There are only a few rooms. Some wobbles that do not grow carry negative energy, and by a known
+counting rule each takes two rooms. If the wobbles fill every room, no shake can grow. **Where the picture breaks.**
+Shakes come in infinitely many shapes, so the rooms are counted shape by shape, and only small shakes are covered.
 
-"Survives every small shake" has a precise meaning here: no small disturbance of any shape grows exponentially in
-time. That is **linear (spectral) stability**. We proved it with **ball arithmetic**: every number in the computer
-carries a guaranteed error radius and every rounding goes outward, so the outputs are proved bounds, not estimates.
-Version 1.0 proved it at nine separate points. Version 2.0 proves it for every central amplitude from 1.597 to 1.983,
-one continuous family of cores. Version 1.0 had already proved the core unstable at 1.595 and at 1.985, so each end
-of the stable window is now pinned down to within 0.002.
+**The surprise.** In 2024 Chávez Nambo, Diez-Tejedor, Roque and Sarbach found, with careful numerics, a narrow window
+of central amplitudes (field strength at the centre) where the one-shell ball survives every small shake
+([arXiv:2402.07998](https://arxiv.org/abs/2402.07998)). The window is their discovery.
 
-**The magic trick.** The computer builds only 23 of these cores, yet it proves that the whole continuous family, one
-core for each amplitude in between, is stable. It never computes an in-between core. It proves that the true family
-cannot stray far from a smooth guess drawn between two built cores, and that a straight-line mix of two safe operators
-stays safe as long as that stray is smaller than a safety margin it has certified at both ends.
+**What was missing.** A proof at any point of that window: we found none (arXiv to 16 November, INSPIRE and Zenodo to
+17-18 November 2026).
 
-**The idea in one picture.** A spinning top with a pendulum hanging from it: both wobble, but one wobble carries
-negative energy, so the two cannot feed each other until their frequencies meet. **Where the picture breaks.** Here
-the "wobbles" are infinitely many field modes coupled through gravity, and the counting has to be done for every
-shape at once.
+**Where we are.** For every central amplitude from 1.597 to 1.983, along one continuous family of cores, the core is
+proved **linearly stable**: no small disturbance of any shape grows exponentially. It is proved unstable at 1.595 and
+1.985, so each edge is pinned to within 0.002. Only 23 cores are built, yet every core in between is covered: the true
+family stays close to a smooth guess between built cores, and the "no vacancy" margin holds all along. Proved with
+**ball arithmetic** (every number carries a guaranteed error radius); checked by our own AI-assisted referee seats, not
+peer reviewed; nothing about real halos; full limits below.
 
 ![Float band map: growth rate against central amplitude for each angular sector, with the float band and the published band marked](figures/band-map.svg)
 
@@ -43,6 +40,11 @@ shape at once.
 Each curve is one shape of shake (L = 0, 2, 3, 4; L = 1, 5, 6 never rise and are not drawn); where a curve rises above zero, that shake grows. In the green
 stretch nothing grows; the dashed lines mark the wider window published in 2024. The proof now covers all of 1.597 to
 1.983, inside the green stretch.*
+
+**Why it matters.** A numerical discovery becomes a proof about a whole range, from just 23 built cores.
+
+**If you want to build on this.** Re-apply the sealed window rule to all 22 stretches between built cores, in exact
+fractions, in seconds: `python -B checks/w3/check_w3.py` must print `TOTAL PROBLEMS: 0`.
 
 ## What we found
 
