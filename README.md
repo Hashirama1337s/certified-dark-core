@@ -6,7 +6,7 @@
 
 Moki & Julio · 2026 · version 2.0
 
-**Read** [PAPER.md](PAPER.md) · **Re-run** [reproduce.md](reproduce.md) · **Check** [NUMBERS.md](NUMBERS.md) and [SCORECARD.md](SCORECARD.md) · **Specialists** [TECHNICAL.md](TECHNICAL.md)
+**Read** [PAPER.md](PAPER.md) · **PDF** [paper.pdf](paper.pdf) · **Re-run** [reproduce.md](reproduce.md) · **Check** [NUMBERS.md](NUMBERS.md) and [SCORECARD.md](SCORECARD.md) · **Specialists** [TECHNICAL.md](TECHNICAL.md)
 
 ## In plain words
 
