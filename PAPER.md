@@ -209,7 +209,7 @@ numbers unchanged) and build-2/out/ is data/r1/.
 
 **Lemma 3.1 (start, r0 = the binary64 number nearest 10⁻⁵).** For u0 ∈ U0 the regular solution exists and is unique on
 [0, r0], with |σ − σ0| ≤ F r²/6 and |u − u0| ≤ sg² r²/6 (sg = 9/5 + 1/100, F = (sg² + |u0| + 1/100)sg).
-*Proof:* the Volterra map V[g](r) = ∫₀^r t⁻²∫₀^t x²g dx dt is a contraction on C[0, r0] (constant < 1/2); a bootstrap
+*Proof:* the Volterra map V\[g](r) = ∫₀^r t⁻²∫₀^t x²g dx dt is a contraction on C[0, r0] (constant < 1/2); a bootstrap
 keeps σ and u within 1/100 of their centre values, far above the actual variation (below 2.5·10⁻¹⁰).
 
 **Lemma 3.2 (existence inside the tube, s ≥ 0).** Let Esc be the set of u0 whose solution "escapes" (exactly one zero,

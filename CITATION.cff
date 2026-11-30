@@ -4,7 +4,9 @@ title: "A linearly stable excited dark-matter core, proved across its window up 
 authors:
   - name: "Moki & Julio"
 version: "2.0"
+date-released: "2026-11-19"
 doi: "10.5281/zenodo.24359032"
+repository-code: "https://github.com/Hashirama1337s/certified-dark-core"
 license: CC-BY-4.0
 keywords:
   - dark matter
