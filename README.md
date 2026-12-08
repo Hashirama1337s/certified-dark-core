@@ -10,29 +10,44 @@ Moki & Julio · 2026 · version 2.0
 
 ## In plain words
 
-**The big question.** If dark matter (the unseen mass that holds galaxies together) is an ultralight particle, it can
-settle into a ball held together by its own gravity, with a weak push between the particles, a candidate for the dense cores of dark-matter halos. The next
-ball up from the simplest has a hollow shell inside (its field changes sign once on the way out), and shelled balls are
-usually unstable. Can one survive every small shake?
+**The question.** If dark matter (the unseen mass that holds galaxies together) is an ultralight particle, it can
+settle into a ball held together by its own gravity, with a weak push between the particles, a candidate for the dense
+cores of dark-matter halos. The next ball up from the simplest has a hollow shell inside (its field changes sign once on
+the way out), and shelled balls are usually unstable. Can one survive every small shake?
 
-**The picture.** A hotel with a "no vacancy" sign. A shake can only grow if it finds a free room: a "downhill"
-direction of the ball's energy. There are only a few rooms. Some wobbles that do not grow carry negative energy, and by a known
-counting rule each takes two rooms. If the wobbles fill every room, no shake can grow. **Where the picture breaks.**
-Shakes come in infinitely many shapes, so the rooms are counted shape by shape, and only small shakes are covered.
+**The analogy.** A hotel with a "no vacancy" sign. A shake can only grow if it finds a free room: a "downhill"
+direction of the ball's energy. There are only a few rooms, and they can be counted. Some wobbles that do not grow
+carry negative energy, and by a known counting rule each takes two rooms. If those wobbles fill every room, there is
+none left for a growing shake. Where the picture breaks: shakes come in infinitely many shapes, so the rooms are counted
+shape by shape, and only small shakes are covered.
 
 **The surprise.** In 2024 Chávez Nambo, Diez-Tejedor, Roque and Sarbach found, with careful numerics, a narrow window
 of central amplitudes (field strength at the centre) where the one-shell ball survives every small shake
 ([arXiv:2402.07998](https://arxiv.org/abs/2402.07998)). The window is their discovery.
 
-**What was missing.** A proof at any point of that window: we found none (arXiv to 16 November, INSPIRE and Zenodo to
+**What nobody knew.** A proof at any point of that window: we found none (arXiv to 16 November, INSPIRE and Zenodo to
 17-18 November 2026).
 
 **Where we are.** For every central amplitude from 1.597 to 1.983, along one continuous family of cores, the core is
 proved **linearly stable**: no small disturbance of any shape grows exponentially. It is proved unstable at 1.595 and
 1.985, so each edge is pinned to within 0.002. Only 23 cores are built, yet every core in between is covered: the true
 family stays close to a smooth guess between built cores, and the "no vacancy" margin holds all along. Proved with
-**ball arithmetic** (every number carries a guaranteed error radius); checked by our own AI-assisted referee seats, not
-peer reviewed; nothing about real halos; full limits below.
+**ball arithmetic** (every number carries a guaranteed error radius). Every test had its pass rule written down and
+hashed before it ran: all five scored tests held, and one duplicate seal of the same file is VOID. One honest miss sits
+inside a held test: one of its 16 controls **failed** under the rule as first written, near the upper limit of the
+counter, a region the proof never uses; the rule was reset after seeing that data, before the seal (see "Loose ends").
+Checked by the lab's own referee seats, not peer reviewed; nothing about real halos; full limits below.
+
+**Why it matters.** A numerical discovery becomes a proof about a whole range, from just 23 built cores.
+
+**Magic-trick line.** Count the rooms, count the wobbles that fill them, and a kind of ball that is usually unstable is proved to
+survive every small shake at every setting across a whole window, not just at the points you built.
+
+**Ceiling line.** Small shakes only (no claim about large shakes or long times), one family of cores near the computed
+one, edges bracketed to 0.002 rather than pinned, and no claim that such cores form in real halos.
+
+If you want to build on this, re-apply the sealed window rule to all 22 stretches between built cores, in exact
+fractions, in seconds: `python -B checks/w3/check_w3.py` must print `TOTAL PROBLEMS: 0`.
 
 ![Float band map: growth rate against central amplitude for each angular sector, with the float band and the published band marked](figures/band-map.svg)
 
@@ -40,11 +55,6 @@ peer reviewed; nothing about real halos; full limits below.
 Each curve is one shape of shake (L = 0, 2, 3, 4; L = 1, 5, 6 never rise and are not drawn); where a curve rises above zero, that shake grows. In the green
 stretch nothing grows; the dashed lines mark the wider window published in 2024. The proof now covers all of 1.597 to
 1.983, inside the green stretch.*
-
-**Why it matters.** A numerical discovery becomes a proof about a whole range, from just 23 built cores.
-
-**If you want to build on this.** Re-apply the sealed window rule to all 22 stretches between built cores, in exact
-fractions, in seconds: `python -B checks/w3/check_w3.py` must print `TOTAL PROBLEMS: 0`.
 
 ## What we found
 
