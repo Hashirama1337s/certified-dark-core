@@ -1,4 +1,4 @@
-# A hollow-shell dark-matter core that survives every small shake: a computer-assisted proof
+# A hollow-shell dark-matter core that survives every small shake: a certified proof
 
 **A ball of dark matter with one hollow shell inside, the kind that is usually unstable, is proved to survive every small shake at every central amplitude from 1.597 to 1.983, sharpening a 2024 numerical discovery; linear stability along one certified family of cores only.**
 
