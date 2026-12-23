@@ -10,7 +10,34 @@ Moki & Julio · 2026 · version 2.0
 
 **Read** [PAPER.md](PAPER.md) · **PDF** [paper.pdf](paper.pdf) · **Re-run** [reproduce.md](reproduce.md) · **Check** [NUMBERS.md](NUMBERS.md) and [SCORECARD.md](SCORECARD.md) · **Specialists** [TECHNICAL.md](TECHNICAL.md)
 
+## At a glance
+
+| | |
+|---|---|
+| **What we found** | A dark-matter ball with one hollow shell survives every small shake, for every central amplitude from 1.597 to 1.983. |
+| **How sure we are** | Proved for one continuous family of balls. The stable window itself was discovered numerically by others in 2024. Not yet reviewed by a human expert. |
+| **Still open** | Large shakes, long times, and whether such balls form in real galaxies. |
+
 ## In plain words
+
+**The question.** If dark matter is an ultralight particle, it can settle into balls held together by their own gravity. The simplest ball is sturdy. The next one up has a hollow shell inside, and shelled balls are usually unstable. Can one survive every small shake?
+
+**The analogy.** Picture a hotel with a "no vacancy" sign. A shake can only grow if it finds a free room, and there are only a few rooms. Certain harmless wobbles each take two rooms. If they fill the hotel, there is no room left for a dangerous one.
+
+**The surprise.** In 2024, Chávez Nambo, Diez-Tejedor, Roque and Sarbach found, with careful numerics, a narrow window where the shelled ball survives. That discovery is theirs.
+
+**What nobody knew.** We found no proof at any point of that window, up to our search in November 2026.
+
+**Where we are.** The ball is proved stable against small shakes from 1.597 to 1.983, and unstable at 1.595 and 1.985. We built only 23 balls, yet every ball in between is covered. All five scored tests held, and one duplicate was void; one control inside them first failed and its rule was reset, as the page explains.
+
+**Why it matters.** A numerical discovery becomes a proof about a whole range, not just the points someone computed.
+
+**Magic-trick line.** Count the rooms, count the guests, and you know no small shake can get in.
+
+**Ceiling line.** Small shakes and one family of balls only. Nothing here says that such cores exist in real galaxies.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
 
 **The question.** If dark matter (the unseen mass that holds galaxies together) is an ultralight particle, it can
 settle into a ball held together by its own gravity, with a weak push between the particles, a candidate for the dense
@@ -47,6 +74,8 @@ survive every small shake at every setting across a whole window, not just at th
 
 **Ceiling line.** Small shakes only (no claim about large shakes or long times), one family of cores near the computed
 one, edges bracketed to 0.002 rather than pinned, and no claim that such cores form in real halos.
+
+</details>
 
 If you want to build on this, re-apply the sealed window rule to all 22 stretches between built cores, in exact
 fractions, in seconds: `python -B checks/w3/check_w3.py` must print `TOTAL PROBLEMS: 0`.
