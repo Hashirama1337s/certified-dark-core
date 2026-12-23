@@ -277,6 +277,7 @@ Text and data: CC BY 4.0 (`LICENSE`). Code: MIT (`LICENSE-CODE`).
 
 ## Related projects
 
+- [schrodinger-newton-ripples-unstable](https://github.com/Hashirama1337s/schrodinger-newton-ripples-unstable): a blob held by its own gravity is unstable as soon as it has ripples
 - [certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman): the critical ball of light exists and has exactly one way to fall
 - [certified-quantum-ball](https://github.com/Hashirama1337s/certified-quantum-ball): which way the quantum world pushes a ball of light
 - All projects: [the Moki & Julio lab map](https://github.com/Hashirama1337s)
