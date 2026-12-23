@@ -85,7 +85,7 @@ PAPER.md, Section 12; the figure itself is the version 1.0 float map); certified
   - For every σ0 in the interval there is a decaying one-node state, continuous in σ0, equal to the certified state
     at 23 rational nodes and unique in an explicit small ball; J L has no spectrum with Re λ > 0 for any of them.
   - 22 of 22 cells, 23 of 23 nodes and 16 of 16 controls HOLD. Every node has K = (2, 2, 2, 0).
-  - Tightest margin: on cell [1625/1000, 33/20] the certified margin beats the worst-case loss by a factor 2.336;
+  - Tightest margin: on cell [1625/1000, 33/20] the certified margin exceeds the worst-case loss by a factor 2.336;
     the branch contraction constant is at most 0.6116, and the ball that encloses the branch is at most 5.620e-06
     times the uniqueness radius.
   - An independent exact-rational checker re-applied the sealed rule to every output file: TOTAL PROBLEMS: 0; in 14
@@ -132,9 +132,9 @@ PAPER.md, Section 12; the figure itself is the version 1.0 float map); certified
   Fairness.
 - **Checked.** Two internal referee rounds on the design; referee-3 on the sealed run (σ0 entered exactly plus four code
   fixes, applied by a sealed amendment and re-run); referee-4 (blind to referee-3) on the whole chain; an engine audit; referee-5 on the
-  written proof; the blind seat. R2 (the twelve-point test) was reviewed by one internal hostile referee (referee-7). It re-derived all twelve verdicts from the released files with an independent script, re-ran the Frobenius check at the eight stable points, and checked the text, the numbers and privacy. An earlier release referee (referee-6) reviewed the R1 parts of this release. The build-3 engine changes were checked by the 9/5 regression and the disc controls, not by a separate engine audit. The R2 certified points have no blind replication. These are internal lab checks, not external peer review.
+  written proof; the blind seat. R2 (the twelve-point test) was reviewed by one internal strict referee (referee-7). It re-derived all twelve verdicts from the released files with an independent script, re-ran the Frobenius check at the eight stable points, and checked the text, the numbers and privacy. An earlier release referee (referee-6) reviewed the R1 parts of this release. The build-3 engine changes were checked by the 9/5 regression and the disc controls, not by a separate engine audit. The R2 certified points have no blind replication. These are internal lab checks, not external peer review.
 - **Checked (version 2.0).** Two internal referee rounds on the window design (referee-W1, referee-W2), an engine and
-  mathematics audit whose patches were applied before the seal (audit-W), and a hostile output referee after the run
+  mathematics audit whose patches were applied before the seal (audit-W), and a strict output referee after the run
   (referee-W3). referee-W3 used its own tools, shipped in `checks/w3/`: an exact-rational re-check of every cell and
   node (0 problems), 14 mutation tests, and an independent float recomputation of four cells (every certified margin
   lies below its float value). These are internal lab checks run with AI assistance, not external peer review.

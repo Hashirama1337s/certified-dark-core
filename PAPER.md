@@ -396,10 +396,10 @@ The Krein table is in Section 1. Counts and D0 are in Sections 4.2-4.3.
 - **Proof checks** (`checks/`): the start interval U0' is contained in the computed one (tube rebuilt from scratch, same
   sha256); the Frobenius slack holds; the assembly of every certified input into K = (2, 2, 2, 0) and the six Krein
   signs is recomputed (`ALL PASS`).
-- **Review.** Two internal hostile referee rounds on the design before any instrument existed (referee-1, referee-2);
+- **Review.** Two internal strict referee rounds on the design before any instrument existed (referee-1, referee-2);
   referee-3 on the sealed run (σ0 entered exactly plus four code fixes, applied through the amendment); referee-4, blind to referee-3, on the
   whole chain; an engine audit (audit-1); referee-5 on the written proof (fixes applied in v2). These are internal lab
-  checks, not external peer review. R2 (the twelve-point test) was reviewed by one internal hostile referee (referee-7). It re-derived all twelve verdicts from the released files with an independent script, re-ran the Frobenius check at the eight stable points, and checked the text, the numbers and privacy. An earlier release referee (referee-6) reviewed the R1 parts of this release. The build-3 engine changes were checked by the 9/5 regression and the disc controls, not by a separate engine audit. The R2 certified points have no blind replication. These are internal lab checks, not external peer review.
+  checks, not external peer review. R2 (the twelve-point test) was reviewed by one internal strict referee (referee-7). It re-derived all twelve verdicts from the released files with an independent script, re-ran the Frobenius check at the eight stable points, and checked the text, the numbers and privacy. An earlier release referee (referee-6) reviewed the R1 parts of this release. The build-3 engine changes were checked by the 9/5 regression and the disc controls, not by a separate engine audit. The R2 certified points have no blind replication. These are internal lab checks, not external peer review.
 
 ---
 
