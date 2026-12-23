@@ -128,7 +128,7 @@ rows are in [SCORECARD.md](SCORECARD.md).*
 What this work leaves open, for anyone who wants to take the next step.
 
 - **Uniqueness beyond the ball.** Is the one-shell core at each σ0 in the window the only one, not just the only one
-  near the computed family? *Status:* open. *Ceiling:* the stable window as a statement about THE first excited core.
+  near the computed family? *Status:* open as far as we know (search of 23 December 2026). *Ceiling:* the stable window as a statement about THE first excited core.
 - **The exact edges.** Each edge is bracketed to width 0.002. Is each transition a single point and a single Krein
   collision, and where exactly? *Status:* UNTESTED. *Start here:* the R2 separation records at 1597/1000 and
   1983/1000 (PAPER.md, Section 7.4).
@@ -141,7 +141,7 @@ What this work leaves open, for anyone who wants to take the next step.
   one shape class of an excited core is always protected.
 - **A different way to break at large σ0.** L = 3 (from 2.75 on the coarse grid) and L = 4 (from 4.05) look like real
   crossings, not collisions. *Status:* UNTESTED; not bisected. *Start here:* `code/band-map/edge.py` at L = 3.
-- **The nonlinear fate.** Whether the proved negative-energy wobbles let the core leak away slowly. *Status:* open;
+- **The nonlinear fate.** Whether the proved negative-energy wobbles let the core leak away slowly. *Status:* open as far as we know (search of 23 December 2026);
   known to happen for excited states of other nonlinear Schrödinger equations. *Ceiling:* whether a linearly stable
   excited core is stable in the sense that matters for halos.
 
