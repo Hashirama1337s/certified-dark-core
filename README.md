@@ -2,6 +2,8 @@
 
 **A ball of dark matter with one hollow shell inside, the kind that is usually unstable, is proved to survive every small shake at every central amplitude from 1.597 to 1.983, sharpening a 2024 numerical discovery; linear stability along one certified family of cores only.**
 
+![The dark-matter ball: A ball of dark matter with one hollow shell inside. When is it stable? 1.597 to 1.983, linearly stable central amplitudes, one family.](brand/header.svg)
+
 [![DOI 10.5281/zenodo.24359032](brand/doi.svg)](https://doi.org/10.5281/zenodo.24359032) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · version 2.0
